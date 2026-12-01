@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.6.2",
+  "version": "0.7.0",
   "files": [
     {
       "path": ".gitignore",
@@ -12,7 +12,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "e9e13194326395b9c3c5b5580c9eaf7585a149e7f9e553eae4fa9949ebf4ff1a"
+      "sha256": "eab7a1ff834b51c69a2c161d8f9e3f0557ba07b225f64aa87f85dc7a40741a08"
     },
     {
       "path": "README.md",
@@ -48,7 +48,7 @@
     },
     {
       "path": "skills/fygo-cli/entries/trim-photos.md",
-      "sha256": "4eccb70d1cea61906b7ba94f376449b1550616e45cd8c137577739fafa116cef"
+      "sha256": "7bb6bf39b177a657adf518017fff286ab094d6758a79c3267706488cb8175d21"
     },
     {
       "path": "skills/fygo-cli/entries/trim-shared.md",
@@ -108,7 +108,7 @@
     },
     {
       "path": "skills/fygo-cli/reference/photos.md",
-      "sha256": "71f8fc7e064510961d505b539ae465745f85731561f24aa0e5551ebbaa53d74f"
+      "sha256": "f11f5c1abb1549655cd07a8384cc8594ed9507edb9dcdab3ac539fdb7101f3db"
     },
     {
       "path": "skills/fygo-cli/reference/power.md",
@@ -144,7 +144,7 @@
     },
     {
       "path": "skills/fygo-cli/reference/workflows/photos-routing.md",
-      "sha256": "25a5301cce48bac8259f5bc62a50b989de9ff7e7c8e535e0750999746734482a"
+      "sha256": "cb3e629ec061cc5c4aa9741b3466f3baed0d6ef7167c08988b8c9c9fa600581c"
     },
     {
       "path": "skills/fygo-cli/reference/workflows/storage-dangerous-ops.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "skills/fygo-cli/runtime-manifest.json",
-      "sha256": "ac27ea6bf9809f2afaa98788edda143d916eeed515d7d4001d0008951dbbd4ef"
+      "sha256": "9cb6af21b7702fa11cd9b2ffc25178b5411abcdb28e42ccf6bf0b38814fcb931"
     },
     {
       "path": "skills/fygo-cli/runtime-setup.md",
@@ -160,7 +160,7 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli",
-      "sha256": "7a127ad9eed097cc2a0dfd122f49534b9550f64b37f7bcb228298388f8286c51"
+      "sha256": "3ceb730669ec74bfcb150252b463b2774cad2bc17dcf87af1d7b77c366218855"
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.cmd",
@@ -168,15 +168,15 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.ps1",
-      "sha256": "9ed5bbb11e19320aa6fe8fe9cb58cad9d439b252bb24f371cb9d2f6c878551a9"
+      "sha256": "0e516af77fc89292dff601fae341b99501069c997080b26f4f4dd5b9f9ac9470"
     },
     {
       "path": "skills/fygo-cli/SKILL.md",
-      "sha256": "a7e252f8c7e68ffc96adfec8d86d868bfb6e60a3d24855ec8d02b24c0885569d"
+      "sha256": "1695ad5462e1dab1a39ceeb38763b3811ed86788eb4efcd931f5b8a8f2830da7"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "11d17818a32f1c6f6d83af6097b9d4044fb05e3a326016f0b74ac4a9f3f0c030"
+      "sha256": "be2a9a242d3391a8e7b1410886e56816e45dcb73bd9a9fbe738e64b726f26bf0"
     }
   ]
 }
