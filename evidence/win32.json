@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "installed-cli-smoke",
+  "result": "PASS",
+  "checkedAt": "2026-12-01T08:52:00.977Z",
+  "candidate": {
+    "sha256": "b525efd4d39669d81a9714791115b0409d9f5d0ee723e9af6079cac128a61f33",
+    "variant": "fygo",
+    "packageName": "@fygonas-labs/fygo-cli",
+    "commandName": "fygo-cli",
+    "skillName": "fygo-cli",
+    "locale": "en",
+    "repository": "fygonas-labs/fygo-cli-skill",
+    "version": "0.7.0",
+    "sourceCommit": "998e0dfd0c93515e36b0ff0d8647b9c51fd67ba7",
+    "sourceSha256": "9550b92c47b9528f556e8be9eb6039250770dbfa3a548450e1940d86e5c9f0b0",
+    "mode": "tagged",
+    "sourceTag": "v0.7.0",
+    "assets": [
+      {
+        "name": "fygonas-labs-fygo-cli-0.7.0.tgz",
+        "sha256": "a53abe43b73adbe3d1fc830680e7f826ec0234714808ba9fc4aea638ba6037a8"
+      },
+      {
+        "name": "fygo-skill.zip",
+        "sha256": "12b9fb01e5ed26e51334e9b2b41a9c0bd376eff7cad67e1c345fc8279d166d11"
+      },
+      {
+        "name": "fygo-cli-0.7.0-darwin-arm64.gz",
+        "sha256": "5538d4ad5d60c898ceaa041bdfaf26f4baf349d5c11dc7326abb4c164f5e7b3c"
+      },
+      {
+        "name": "fygo-cli-0.7.0-darwin-x64.gz",
+        "sha256": "b3134ce2cb002d2f952c2af86f088fa23fc33801d381526ffbcb2f58f85955bc"
+      },
+      {
+        "name": "fygo-cli-0.7.0-linux-arm64.gz",
+        "sha256": "2d4012c46db074cce0f12470390b26011584c223e310195eb983fdd078306108"
+      },
+      {
+        "name": "fygo-cli-0.7.0-linux-x64.gz",
+        "sha256": "cc5cc62e49a4218ae4a13a07c988fdfa19aedafc3203af310cbaace8982b1902"
+      },
+      {
+        "name": "fygo-cli-0.7.0-windows-arm64.gz",
+        "sha256": "fef088d7b33c221e127ca8b65a4d08028f0fa4202d75630a4f10224aa19d5f22"
+      },
+      {
+        "name": "fygo-cli-0.7.0-windows-x64.gz",
+        "sha256": "c73f7cc15ee2483e9b18b0f7dc2552d5f816f7a5430696cc346a2504371d8dc2"
+      }
+    ]
+  },
+  "environment": {
+    "platform": "win32",
+    "arch": "x64",
+    "machine": "x86_64",
+    "release": "10.0.26200",
+    "node": "v24.21.0",
+    "npm": "11.19.0",
+    "tools": {
+      "node": "C:\\nvm4w\\nodejs\\node.exe",
+      "npm": "C:\\nvm4w\\nodejs\\npm.cmd",
+      "unzip": "C:\\Program Files\\Git\\usr\\bin\\unzip.exe"
+    }
+  },
+  "ci": {
+    "pipelineId": "14606",
+    "jobId": "46078",
+    "runnerId": "42",
+    "runnerArchitecture": "windows/amd64",
+    "commit": "998e0dfd0c93515e36b0ff0d8647b9c51fd67ba7"
+  },
+  "publicSkill": {
+    "tool": "skills@1.7.2",
+    "filesCompared": 39,
+    "result": "PASS",
+    "execution": "passed: independent launcher cold download and hot cache without Node/npm on PATH"
+  },
+  "checks": [
+    "installed-shim-version",
+    "installed-shim-help",
+    "installed-skill",
+    "product-boundary",
+    "native-version-source",
+    "public-skill-installer",
+    "cold-host-download",
+    "hot-cache-reuse",
+    "standalone-skill-runtime",
+    "public-skill-runtime"
+  ],
+  "notVerified": [
+    "NAS/device operations",
+    "OAuth authorization",
+    "npm registry installation",
+    "live GitHub/npm binary mirror availability",
+    "other CPU architectures"
+  ]
+}
