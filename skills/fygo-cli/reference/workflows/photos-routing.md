@@ -37,22 +37,21 @@ sample. For previews, choose a few representative results and call
 
 ### Natural-language AI search
 
-Check readiness before searching:
+Use a named command to check model readiness and search automatically:
 
 ```bash
-fygo-cli photos request post /api/v1/magic-search/ready --yes
-fygo-cli photos request post /api/v1/magic-search/do \
-  --json '{"keyword":"sunset at the beach","antiFilters":[]}' --yes
+fygo-cli photos magic-search "sunset at the beach"
+fygo-cli photos search "sunset at the beach" --ai
 ```
 
-AI search is a separate endpoint from filtered `photos search`. It usually
-returns `response.data.list` without a stable `total`; report only the number
-returned. If the model is missing, not ready or incompatible with the query
-language, report the business error. A filename-search fallback is not an AI result.
+Both forms support `--exclude-filter name=value`, reject `--filter` / `--limit`, and need no
+`--yes`. HTTP or business errors cause a nonzero exit status. Stop if the model is not ready
+or does not support the query language. Results are in `list`; report only its returned
+length and select IDs for previews.
 
-`photos request` preserves the raw envelope and can exit 0 even when
-`response.code != 0`. Both calls require `httpStatus` in `200..299` and
-`response.code == 0`. Select result IDs from `response.data.list` for previews.
+For generic `photos request` diagnostics, check `httpStatus` in `200..299` and
+`response.code == 0` yourself. The raw list is at `response.data.list`.
+See the Photos reference for the full contract.
 
 ### Sampled previews
 

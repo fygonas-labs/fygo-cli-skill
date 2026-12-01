@@ -45,7 +45,7 @@ The user handles passwords, 2FA and browser consent. Accept only the code they e
 
 - [Connections and authentication](entries/trim-shared.md): Sign in, select connection targets or profiles, troubleshoot sessions and connections, validate devices, and apply common safety rules.
 - [Files](entries/trim-file.md): List and search files, upload local files, inspect shared directories and ACLs, or determine current-user and NAS path semantics.
-- [Photos](entries/trim-photos.md): Browse photo folders, search photos, inspect details, and obtain thumbnail or original preview links.
+- [Photos](entries/trim-photos.md): Browse photo folders, search photos with filters or natural-language AI, inspect details, and obtain thumbnail or original preview links.
 - [App Center](entries/trim-app.md): Manage installed applications, App Center installation, FPK packages, updates, application entries and lifecycle operations.
 - [Docker](entries/trim-docker.md): Inspect and manage Docker images, containers, Compose projects and long-running lifecycle operations.
 - [Downloads](entries/trim-download.md): List, search, create and control download tasks; inspect task files, statistics and state transitions.
@@ -55,3 +55,5 @@ The user handles passwords, 2FA and browser consent. Accept only the code they e
 - [Storage](entries/trim-storage.md): Inspect storage pools, disks and SMART data, or perform mounting, expansion, disk replacement, formatting and other high-risk storage writes.
 - [System and power](entries/trim-system.md): Inspect static system identity, model, versions, volumes, hardware and power schedules, or reboot and power off a device.
 - [Users and permissions](entries/trim-user.md): Inspect users, groups, signed-in devices and current permissions, manage users, or choose the correct authenticated profile.
+
+For natural-language image search, use `fygo-cli photos search "sunset at the beach" --ai` or the equivalent `photos magic-search`; read `reference/photos.md` for parameters and results.

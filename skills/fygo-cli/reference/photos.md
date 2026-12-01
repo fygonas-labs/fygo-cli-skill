@@ -10,6 +10,7 @@ Photos uses the current profile's system access token to call native HTTP APIs t
 | --- | --- |
 | `photos folders` | Watched folders, scan status and photo/video counts |
 | `photos search <keyword>` | Conditional-search matches, timeline and total |
+| `photos magic-search <description>` / `photos search <description> --ai` | AI semantic search with automatic model readiness check |
 | `photos info <id>` | File, capture, location, tag and thumbnail fields |
 | `photos preview <id>` | Absolute preview URL at the requested size |
 | `photos request <method> <path>` | Raw HTTP and business response from an unwrapped endpoint |
@@ -106,7 +107,35 @@ Output fields include `id`, `fileName`, `category`, `size`, `previewUrl`, `origi
 
 ## AI semantic search
 
-Check the model before running a natural-language query:
+Describe the image in natural language. These two forms are equivalent:
+
+```bash
+fygo-cli photos magic-search "sunset at the beach"
+fygo-cli photos search "sunset at the beach" --ai
+fygo-cli photos search "sunset at the beach" --ai --exclude-filter not_geo=1
+```
+
+The command checks model readiness before searching. Both calls are queries and need no `--yes`.
+The keyword must not be empty. Repeatable `--exclude-filter name=value` arguments are supported.
+AI mode rejects `--limit` and `--filter`. Without `--ai`, `photos search` uses conditional search.
+
+| Endpoint | Request | Response |
+| --- | --- | --- |
+| `POST /p/api/v1/magic-search/ready` | No body | `code == 0` means ready; no `data` field is required |
+| `POST /p/api/v1/magic-search/do` | Required `keyword`; `antiFilters` exclusion array | `data.list[]` contains this call's AI matches |
+
+Named commands output `data` directly, with matches in `list` and relative `*Url` fields converted
+to absolute URLs. There is no stable `total`; the CLI does not invent one. Report only the returned
+`list` length. Select an `id` and run `photos preview <id> --size m` for previews; the browser still
+needs an authenticated session.
+
+Non-2xx HTTP, missing business codes and nonzero business codes cause a nonzero exit status.
+A failed readiness check stops before search. Business code `4044` explains that the current model
+does not support the query language; switch models in Photos first. Other business errors retain
+their original code and message. A search response without a `data.list` array also fails.
+There is no automatic fallback to conditional search.
+
+For raw-response diagnostics, generic requests remain available:
 
 ```bash
 fygo-cli photos request post /api/v1/magic-search/ready --yes
@@ -114,14 +143,9 @@ fygo-cli photos request post /api/v1/magic-search/do \
   --json '{"keyword":"sunset at the beach","antiFilters":[]}' --yes
 ```
 
-| Endpoint | Request | Response |
-| --- | --- | --- |
-| `POST /p/api/v1/magic-search/ready` | No body | `code == 0` indicates that the current model is available |
-| `POST /p/api/v1/magic-search/do` | Required `keyword`; optional `antiFilters` | `data.list[]` contains this call's AI matches |
-
-In generic-request output, the AI list is at `response.data.list`. This endpoint has no stable `total`, so `list` length means only the number returned by this call, not an exact library-wide total. For previews, select `id` from AI results and run `photos preview <id> --size m`; relative URLs from raw AI responses must not be treated directly as accessible links.
-
-Business code `4044` means the current model does not support the query language: switch models first. Report other nonzero business codes unchanged and stop. Do not fall back to filename search and continue claiming AI results.
+Generic requests retain the raw envelope, with matches at `response.data.list`. Check both
+`httpStatus` and `response.code`; process exit status alone is insufficient. Relative URLs in
+these raw responses are not normalized.
 
 ## Generic request
 
