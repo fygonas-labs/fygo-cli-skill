@@ -232,3 +232,14 @@ Uninstall waits until the app no longer appears in the installed app list. This 
 ./scripts/fygo-cli app start trim.alist --yes
 ./scripts/fygo-cli app uninstall trim.alist --yes
 ```
+
+## Manual package signature confirmation
+
+Manual FPK installation and install/update with `--package-type file` check package signatures. Only a verified result without a confirmation requirement proceeds directly. For unsigned, invalid, unavailable or missing verification, run dry-run and show the user the `packageRisk` status, reason, fingerprint and confirmation requirement. Add `--accept-package-risk <fingerprint>` only after the user explicitly accepts that package's risk; `--yes` and `--accept-license` do not provide this consent.
+
+```bash
+./scripts/fygo-cli app install-fpk ./demo.fpk --dry-run --yes
+./scripts/fygo-cli app install-fpk ./demo.fpk --accept-package-risk '<fingerprint>' --yes
+```
+
+Dry-run still uploads/parses the package but starts no installation. A mismatched fingerprint is rejected even during dry-run. If no usable fingerprint is available, use a server supporting package verification or App Center UI. On `10900`, stop, rerun dry-run and obtain explicit confirmation of the current result; never automatically reuse the old fingerprint. Accepting risk does not make an unsigned package trusted.

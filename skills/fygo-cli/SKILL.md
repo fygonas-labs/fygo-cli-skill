@@ -57,3 +57,5 @@ The user handles passwords, 2FA and browser consent. Accept only the code they e
 - [Users and permissions](entries/trim-user.md): Inspect users, groups, signed-in devices and current permissions, manage users, or choose the correct authenticated profile.
 
 For natural-language image search, use `fygo-cli photos search "sunset at the beach" --ai` or the equivalent `photos magic-search`; read `reference/photos.md` for parameters and results.
+
+Before manual FPK installation, run `app install-fpk <file> --dry-run --yes`. After the user reviews and accepts the package risk, confirm its exact fingerprint with `--accept-package-risk <fingerprint>`; see `reference/app-center.md`.
