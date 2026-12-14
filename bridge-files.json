@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.7.0",
+  "version": "0.8.0",
   "files": [
     {
       "path": ".gitignore",
@@ -12,7 +12,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "eab7a1ff834b51c69a2c161d8f9e3f0557ba07b225f64aa87f85dc7a40741a08"
+      "sha256": "63db09d8a85ca250f6db7a212a39a64f0f66a211d994c87aa2cc423b0ec66302"
     },
     {
       "path": "README.md",
@@ -80,7 +80,7 @@
     },
     {
       "path": "skills/fygo-cli/reference/app-center.md",
-      "sha256": "d60b3df98e6d4dc9cc42a82f0f998f711a4d554ce0d36af1c73fa4c06278c968"
+      "sha256": "37fd8bb39b42e1bda3da8518b5b437f2d1fc3433080a31782f6e30b0ea9e2845"
     },
     {
       "path": "skills/fygo-cli/reference/dockermgr.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "skills/fygo-cli/runtime-manifest.json",
-      "sha256": "9cb6af21b7702fa11cd9b2ffc25178b5411abcdb28e42ccf6bf0b38814fcb931"
+      "sha256": "0a1d3ebce1e6cea9915f4e03d46add3bd2e33f3d59e97aa2287694b7b6fae964"
     },
     {
       "path": "skills/fygo-cli/runtime-setup.md",
@@ -160,7 +160,7 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli",
-      "sha256": "3ceb730669ec74bfcb150252b463b2774cad2bc17dcf87af1d7b77c366218855"
+      "sha256": "a3e60e654d0e8531907d362e4249532336087bee40212b16b77479d91569ba88"
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.cmd",
@@ -168,15 +168,15 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.ps1",
-      "sha256": "0e516af77fc89292dff601fae341b99501069c997080b26f4f4dd5b9f9ac9470"
+      "sha256": "ced0f0be97768359b75c2ee131adaf046e6ef1417f6f36d0b41248909abd0299"
     },
     {
       "path": "skills/fygo-cli/SKILL.md",
-      "sha256": "1695ad5462e1dab1a39ceeb38763b3811ed86788eb4efcd931f5b8a8f2830da7"
+      "sha256": "d9c898acfe10a426fb6357be364a309f61eb629da24b27e61d51e0b58f107d48"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "be2a9a242d3391a8e7b1410886e56816e45dcb73bd9a9fbe738e64b726f26bf0"
+      "sha256": "4ade37669f8e2b3fd64f25fc6350f47e3831beb935ed38393796d67bd2665bf5"
     }
   ]
 }
