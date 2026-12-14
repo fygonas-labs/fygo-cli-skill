@@ -1,0 +1,74 @@
+{
+  "schema": 1,
+  "kind": "three-os-installed-cli",
+  "result": "PASS",
+  "variant": "fygo",
+  "candidate": {
+    "sha256": "dca5ac09dacd6efd989ce5383ab891779860452ca9c061f157a4f5248aba101a",
+    "variant": "fygo",
+    "packageName": "@fygonas-labs/fygo-cli",
+    "commandName": "fygo-cli",
+    "skillName": "fygo-cli",
+    "locale": "en",
+    "repository": "fygonas-labs/fygo-cli-skill",
+    "version": "0.8.0",
+    "sourceCommit": "a725de5bb3151a51a43c2398c4b3b1c38266417f",
+    "sourceSha256": "3816ac519d086284228d4d9175834425f48b8a8c6e3058d982a5d68718b8e04b",
+    "mode": "tagged",
+    "sourceTag": "v0.8.0",
+    "assets": [
+      {
+        "name": "fygonas-labs-fygo-cli-0.8.0.tgz",
+        "sha256": "784803d0f708026936c54e604018bf0fa7ad8ebe430dc37e93857d6ccdd5d7ff"
+      },
+      {
+        "name": "fygo-skill.zip",
+        "sha256": "385c81f519f56bd2d906d616a8b5d760da3de61d4951059e910c3e2d054be29b"
+      },
+      {
+        "name": "fygo-cli-0.8.0-darwin-arm64.gz",
+        "sha256": "60b34a7b1b9d3135122e08cb15f1ba9ea9348014187c7b0773f52269e86d2b3c"
+      },
+      {
+        "name": "fygo-cli-0.8.0-darwin-x64.gz",
+        "sha256": "f0e078669d71ec9790301fc78ea0bfda97a583347992f92cb97d1a634a7884b5"
+      },
+      {
+        "name": "fygo-cli-0.8.0-linux-arm64.gz",
+        "sha256": "a5df8b2b7193004990c13f98290d974d41346efc9ccb33f2cdd49bb8a0daf784"
+      },
+      {
+        "name": "fygo-cli-0.8.0-linux-x64.gz",
+        "sha256": "777dad2591d88946176ae330337c8205f2b509b1eba0d8f568931855d4d9ea44"
+      },
+      {
+        "name": "fygo-cli-0.8.0-windows-arm64.gz",
+        "sha256": "5e3904c606a37f8e349431b6432686f1dfa350a5ff368b0d4891da40b2334ed0"
+      },
+      {
+        "name": "fygo-cli-0.8.0-windows-x64.gz",
+        "sha256": "2a16522ed2efc24c617f495b9de03b73e8005cfcd40ecacd62c65ebb77517145"
+      }
+    ]
+  },
+  "reports": [
+    {
+      "name": "darwin.json",
+      "sha256": "7d0bfc7bc4f323dcf16dca238982a49b8b55a3c3a74abbd4275ef5517512239b",
+      "platform": "darwin",
+      "arch": "arm64"
+    },
+    {
+      "name": "linux.json",
+      "sha256": "8f1605aec8b79744be642da15ba370be6184aac3e517ebe044772bb8e0a185ac",
+      "platform": "linux",
+      "arch": "x64"
+    },
+    {
+      "name": "win32.json",
+      "sha256": "761e8b336d913f0bb64b4b22d37046a4a77f5d518a3a699259e5ffbcc7efd6d3",
+      "platform": "win32",
+      "arch": "x64"
+    }
+  ]
+}

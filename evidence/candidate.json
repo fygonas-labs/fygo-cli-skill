@@ -1,0 +1,220 @@
+{
+  "schema": 1,
+  "variant": "fygo",
+  "packageName": "@fygonas-labs/fygo-cli",
+  "commandName": "fygo-cli",
+  "skillName": "fygo-cli",
+  "locale": "en",
+  "repository": "fygonas-labs/fygo-cli-skill",
+  "version": "0.8.0",
+  "sourceCommit": "a725de5bb3151a51a43c2398c4b3b1c38266417f",
+  "sourceSha256": "3816ac519d086284228d4d9175834425f48b8a8c6e3058d982a5d68718b8e04b",
+  "sourceTag": "v0.8.0",
+  "mode": "tagged",
+  "publication": "not published; downstream acceptance and publication gates still required",
+  "assets": [
+    {
+      "name": "fygonas-labs-fygo-cli-0.8.0.tgz",
+      "sha256": "784803d0f708026936c54e604018bf0fa7ad8ebe430dc37e93857d6ccdd5d7ff"
+    },
+    {
+      "name": "fygo-skill.zip",
+      "sha256": "385c81f519f56bd2d906d616a8b5d760da3de61d4951059e910c3e2d054be29b"
+    },
+    {
+      "name": "fygo-cli-0.8.0-darwin-arm64.gz",
+      "sha256": "60b34a7b1b9d3135122e08cb15f1ba9ea9348014187c7b0773f52269e86d2b3c"
+    },
+    {
+      "name": "fygo-cli-0.8.0-darwin-x64.gz",
+      "sha256": "f0e078669d71ec9790301fc78ea0bfda97a583347992f92cb97d1a634a7884b5"
+    },
+    {
+      "name": "fygo-cli-0.8.0-linux-arm64.gz",
+      "sha256": "a5df8b2b7193004990c13f98290d974d41346efc9ccb33f2cdd49bb8a0daf784"
+    },
+    {
+      "name": "fygo-cli-0.8.0-linux-x64.gz",
+      "sha256": "777dad2591d88946176ae330337c8205f2b509b1eba0d8f568931855d4d9ea44"
+    },
+    {
+      "name": "fygo-cli-0.8.0-windows-arm64.gz",
+      "sha256": "5e3904c606a37f8e349431b6432686f1dfa350a5ff368b0d4891da40b2334ed0"
+    },
+    {
+      "name": "fygo-cli-0.8.0-windows-x64.gz",
+      "sha256": "2a16522ed2efc24c617f495b9de03b73e8005cfcd40ecacd62c65ebb77517145"
+    }
+  ],
+  "publicFiles": [
+    {
+      "name": "LICENSE",
+      "sha256": "36159a5adc36108c13ce7987ffaf934eecddb4a3f50fef50b73103e7f3331515"
+    },
+    {
+      "name": "README.md",
+      "sha256": "70896c8e14fec9a05a95246472bce95e9a05878495276bb5bd9a4f5d9c6b79ab"
+    },
+    {
+      "name": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "4ade37669f8e2b3fd64f25fc6350f47e3831beb935ed38393796d67bd2665bf5"
+    },
+    {
+      "name": "skills/fygo-cli/LICENSE",
+      "sha256": "36159a5adc36108c13ce7987ffaf934eecddb4a3f50fef50b73103e7f3331515"
+    },
+    {
+      "name": "skills/fygo-cli/SKILL.md",
+      "sha256": "d9c898acfe10a426fb6357be364a309f61eb629da24b27e61d51e0b58f107d48"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-app.md",
+      "sha256": "f83ce2e8e67924b594da2c118a728fe2c8d4748f00b9048cd1ea729b940dd97f"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-docker.md",
+      "sha256": "22561acf47675d20478657050e6eaa44efcea55b31554c72a76c570308547707"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-download.md",
+      "sha256": "05502ad346bcdde6e7d40a3f1fc25c4e93bc678e6d8f69a9f3492cd6743f4ee6"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-file.md",
+      "sha256": "865b61e3eedb823cf693db5426b56b07f34c7abb7e7bd0b819fe1efb5aae323c"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-log.md",
+      "sha256": "b619d716d8de046c6327bc1e7724f64d5bdc4aa3e2e3f0d28b28b9e5e78145c2"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-monitor.md",
+      "sha256": "f25cc450273cc72ba0bf7b7d2ef8058cdfe887d9504f2f3219f73a0b245fe1b8"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-network.md",
+      "sha256": "cbfeb709064145d8b3f738dd655e5c0c8812930a3138d3fa3ab39426cca208f5"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-photos.md",
+      "sha256": "7bb6bf39b177a657adf518017fff286ab094d6758a79c3267706488cb8175d21"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-shared.md",
+      "sha256": "47ebb15da90b04c800df26d56297d077d3daffe194ad1103421be41374719bc7"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-storage.md",
+      "sha256": "5d7ff8c5cdd254573753c5a9417d0cf66ac93c281cd7e3fa4b9a169bcad0e7bc"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-system.md",
+      "sha256": "a4436e4a7dcec4661338e6c009df2e806b81ac46229f7432bdab2cd9b6a9abc3"
+    },
+    {
+      "name": "skills/fygo-cli/entries/trim-user.md",
+      "sha256": "84e85c22e4634e0980354443ac2cd546843341a85bf86df29e63004f24645cdd"
+    },
+    {
+      "name": "skills/fygo-cli/reference/_conventions.md",
+      "sha256": "afb23bf6461377f71bb16af705f406fb07c3a2a90ca718062ec635b13c50d304"
+    },
+    {
+      "name": "skills/fygo-cli/reference/_index.md",
+      "sha256": "8457eb9105c6fe8035c2cc27eb0fb97e8f45ca231d6c013da81e02eeb4da81b0"
+    },
+    {
+      "name": "skills/fygo-cli/reference/app-center.md",
+      "sha256": "37fd8bb39b42e1bda3da8518b5b437f2d1fc3433080a31782f6e30b0ea9e2845"
+    },
+    {
+      "name": "skills/fygo-cli/reference/dockermgr.md",
+      "sha256": "1f7d64f552b2b00b8fb2b56a393e93541a7ee9e993c82d74d54bc997f1dc81c1"
+    },
+    {
+      "name": "skills/fygo-cli/reference/download.md",
+      "sha256": "3b7086ddc332832d8408bc30b861030a6902050554529f89c5ec68b0f361751b"
+    },
+    {
+      "name": "skills/fygo-cli/reference/file.md",
+      "sha256": "0a2e9c6bf438f0dc09b63e2459cd3307f579f3a182a7dc1f4fd106af5273ce5c"
+    },
+    {
+      "name": "skills/fygo-cli/reference/log.md",
+      "sha256": "7e2323d89068b74ad4fde39cfad98ec8e9cb381d3b1dcae27a29a149d2e2f4e1"
+    },
+    {
+      "name": "skills/fygo-cli/reference/network.md",
+      "sha256": "82235d7b12aee58deed07a6f8bbea12535f2ab78c4db15d1790c9fcfad1f619f"
+    },
+    {
+      "name": "skills/fygo-cli/reference/oauth.md",
+      "sha256": "c48cd30bd9559cda0adeb5a9041e75fb5ae5a92c43d43edbf5928d7126fea6ed"
+    },
+    {
+      "name": "skills/fygo-cli/reference/photos.md",
+      "sha256": "f11f5c1abb1549655cd07a8384cc8594ed9507edb9dcdab3ac539fdb7101f3db"
+    },
+    {
+      "name": "skills/fygo-cli/reference/power.md",
+      "sha256": "2de1df255c27c73da8bad8eca129644f42d26c7992769e7ad11f8a8dc834972d"
+    },
+    {
+      "name": "skills/fygo-cli/reference/resmon.md",
+      "sha256": "6b601ce265c9d87a17825ba1a2cf57df1b0a01f68ee688244328cae40908b0cb"
+    },
+    {
+      "name": "skills/fygo-cli/reference/stor.md",
+      "sha256": "6c3227509ae74be0ceee6fc0f96baee0d3214ec031969c6c74055f9ac500c082"
+    },
+    {
+      "name": "skills/fygo-cli/reference/sysinfo.md",
+      "sha256": "f10b60edfd304491b918067f2401ee92ccee36cf6820f0c61ee25398a9573347"
+    },
+    {
+      "name": "skills/fygo-cli/reference/user.md",
+      "sha256": "33e2e4623de7898bd47542ff82f8ed478577bdd01f0d12c88ce974fea184bf77"
+    },
+    {
+      "name": "skills/fygo-cli/reference/workflows/device-validation.md",
+      "sha256": "530d5fa21bfd156c0927b41c537538f7411855fb3d1ba98d5e5cfd7c6688f982"
+    },
+    {
+      "name": "skills/fygo-cli/reference/workflows/file-routing.md",
+      "sha256": "a55f31c0c62796b917e32dbfcd6db0c2dad4d2a37738722f6489b6541e4ec0ce"
+    },
+    {
+      "name": "skills/fygo-cli/reference/workflows/file-upload-validation.md",
+      "sha256": "8b61cdc3e66825f6dfdafe06adfe2083795936fc04424e7d3caeb8e7bdefa9cb"
+    },
+    {
+      "name": "skills/fygo-cli/reference/workflows/photos-routing.md",
+      "sha256": "cb3e629ec061cc5c4aa9741b3466f3baed0d6ef7167c08988b8c9c9fa600581c"
+    },
+    {
+      "name": "skills/fygo-cli/reference/workflows/storage-dangerous-ops.md",
+      "sha256": "9eb0b0acd88578d0e83d952b50b9da6d02849001fe9a8e33862ab94a58345a1e"
+    },
+    {
+      "name": "skills/fygo-cli/runtime-manifest.json",
+      "sha256": "0a1d3ebce1e6cea9915f4e03d46add3bd2e33f3d59e97aa2287694b7b6fae964"
+    },
+    {
+      "name": "skills/fygo-cli/runtime-setup.md",
+      "sha256": "ec612c619afa3d309bea4e38fa58638675cca88aef9c5c58e5d50c0716d63f74"
+    },
+    {
+      "name": "skills/fygo-cli/scripts/fygo-cli",
+      "sha256": "a3e60e654d0e8531907d362e4249532336087bee40212b16b77479d91569ba88"
+    },
+    {
+      "name": "skills/fygo-cli/scripts/fygo-cli.cmd",
+      "sha256": "f8af9f65b8e304ed995d3126016de04a40711e528db3b8b5c670b769e9c17547"
+    },
+    {
+      "name": "skills/fygo-cli/scripts/fygo-cli.ps1",
+      "sha256": "ced0f0be97768359b75c2ee131adaf046e6ef1417f6f36d0b41248909abd0299"
+    }
+  ],
+  "reportSha256": "2dee486b2238f6d5b926eb5b8f16393eff17f6ee77768f25691204580643c422"
+}
