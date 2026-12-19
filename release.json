@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 2,
+  "variant": "fygo",
+  "packageName": "@fygonas-labs/fygo-cli",
+  "commandName": "fygo-cli",
+  "repository": "fygonas-labs/fygo-cli-skill",
+  "version": "0.8.2",
+  "tag": "v0.8.2",
+  "sourceCommit": "8b080182eac1a4a3665a84f1bb9586c660588ee9",
+  "evidenceSha256": {
+    "candidate.json": "dad5e7b0a340900cd058b92d9992662ebf6e6c36c8f8e5448250a42a8cc35d9f",
+    "gate.json": "4182651142f4392a77ce620d426039aa203acaafe8693c903c44ee6942b09147",
+    "darwin.json": "2eec22e17902c8865878a63cc755eb0ed470b7fecbd7a91698066a97d4d9f023",
+    "linux.json": "c24dd6f45934429a83053ac44a826c6d6019e48636ddd527e8fb7c7325bc205e",
+    "win32.json": "2e9ea14a77d4068c2bcc423b68e81be06a3bc666c42dd6c92654feb5117280d9"
+  },
+  "bridgeManifestSha256": "09530a9fef3ac0b216f46fc343ee309db1e2b43f413e9701e4dc61365418ff03",
+  "assets": [
+    {
+      "name": "fygonas-labs-fygo-cli-0.8.2.tgz",
+      "sha256": "aa25a28c4cda2a66d2b35a23efdc7cfedf20677487f6cb9fa78c111092913259"
+    },
+    {
+      "name": "fygo-skill.zip",
+      "sha256": "004ff57f1f8c9df4e708b75cbc70c28cc543488d81a349096c1da3d3ff6f9894"
+    },
+    {
+      "name": "fygo-cli-0.8.2-darwin-arm64.gz",
+      "sha256": "f4b50cb8d231d705d4fd209447bdf37212973d5c580a7f0395d837d9b30b3931"
+    },
+    {
+      "name": "fygo-cli-0.8.2-darwin-x64.gz",
+      "sha256": "d28bdd7a57cb1345b4efaa0500116e6c5daf8b6b443301d7f6c6c4164e371274"
+    },
+    {
+      "name": "fygo-cli-0.8.2-linux-arm64.gz",
+      "sha256": "25bac4054cf5cb66cf5d39038bc51f2e26611bfdee3867e6c8ba537de1cbf4fc"
+    },
+    {
+      "name": "fygo-cli-0.8.2-linux-x64.gz",
+      "sha256": "6b5ff8d096971e3c3361e1daa5499d89b235270743ae552203de5d9060e1c4a3"
+    },
+    {
+      "name": "fygo-cli-0.8.2-windows-arm64.gz",
+      "sha256": "eadbfa03cd0067e8d15cdc724dd33a305e02154ec08abf43555043feb28adc75"
+    },
+    {
+      "name": "fygo-cli-0.8.2-windows-x64.gz",
+      "sha256": "6a69ff3ea96ae9d6747164ae287ff36a529aadb3c6fcd9beee4da1741e351d0c"
+    }
+  ]
+}
