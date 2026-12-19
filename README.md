@@ -16,7 +16,9 @@ Resolve `scripts/fygo-cli` (macOS/Linux) or `scripts/fygo-cli.cmd` (Windows) fro
 
 First execution automatically downloads one fixed-version CLI for this host; progress goes to stderr and later calls reuse the current user's cache. Standalone execution needs no Node/npm or global CLI. macOS/Linux require system curl, gzip, a SHA-256 tool (sha256sum or shasum), and standard shell utilities. For download failures, damaged caches or mirror configuration, read [first-use guidance](skills/fygo-cli/runtime-setup.md), follow its recovery steps and retry the original command. Skill updates are explicit; existing entries never upgrade themselves.
 
-On Windows, call `scripts/fygo-cli.ps1` from PowerShell 5.1 or 7; the `.cmd` entry uses system Windows PowerShell. Quote arguments for the active shell; single quotes are recommended for JSON in PowerShell. Windows downloads and decompresses with system .NET and needs no Unix utilities. If PowerShell is missing or execution policy blocks the script, resolve the local environment issue and retry the same entry.
+On Windows PowerShell 5.1 or 7, call `scripts/fygo-cli.cmd`. It uses Windows PowerShell with an execution-policy override, so the `.ps1` file is not blocked by the default policy. Quote arguments for the active shell, with single quotes recommended for JSON.
+
+In Git Bash or MSYS2, also call `scripts/fygo-cli.cmd` and set `export MSYS_NO_PATHCONV=1` first. `export MSYS2_ARG_CONV_EXCL='*'` is an equivalent option. Without this setting, `/vol{n}/...` arguments are rewritten into paths under the Git installation directory and the CLI reports `Unsupported path`. Windows downloads and decompresses with system .NET and needs no Unix utilities.
 
 ## Authorize and use
 
