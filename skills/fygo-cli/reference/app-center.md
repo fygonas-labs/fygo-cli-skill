@@ -39,9 +39,9 @@
 | `app update-cancel <taskId>` | Cancel an App Center update task | Success message |
 | `app install <appName>` | Download and install an App Center package by name and version | Success message |
 | `app install <appName> --dry-run` | Download and inspect an App Center package without starting install | Success message |
-| `app install-fpk <localFile.fpk>` | Upload and install a local fpk package | Success message |
-| `app install-fpk --remote-path /vol.../*.fpk` | Install an fpk package already stored on the NAS | Success message |
-| `app install-fpk <localFile.fpk> --dry-run` / `--remote-path ... --dry-run` | Inspect an fpk package without starting install | JSON plan |
+| `app install-fpk <localFile.fpk>` | Upload and install or upgrade from a local fpk package | Success message |
+| `app install-fpk --remote-path /vol.../*.fpk` | Install or upgrade from an fpk package already stored on the NAS | Success message |
+| `app install-fpk <localFile.fpk> --dry-run` / `--remote-path ... --dry-run` | Inspect an fpk package without starting an install or update | JSON plan |
 | `app update <appName>` | Download and update an installed app to a target version | Success message |
 | `app update <appName> --dry-run` | Download and inspect an App Center update without starting update | Success message |
 | `app start <appName>` | Start an installed app | Success message |
@@ -132,7 +132,7 @@ For config write commands, `--fields` must be a JSON object. `app config set` ad
 
 For `app install`, `app update`, and `app install-fpk`, `--volume-id` is recommended. If omitted, CLI reads App Center sysconfig and uses `downloadAndInstallVolumeID`, with `volumeID` as compatibility fallback. The value must be positive; if no usable default exists, CLI rejects and asks for `--volume-id`.
 
-Use `app install-fpk <localFile.fpk> --volume-id <volumeId> --dry-run --yes` before a risky manual install. Dry-run still uploads a local FPK so App Center can parse it, then reads install info and applies CLI safety guards, but it does not call `/app-center/v1/install/task`.
+Use `app install-fpk <localFile.fpk> --volume-id <volumeId> --dry-run --yes` before a risky manual install. Dry-run still uploads a local FPK so App Center can parse it, then reads install or update info and applies CLI safety guards, but it does not call `/app-center/v1/install/task` / `/app-center/v1/update/task`.
 
 Use `app install-fpk --remote-path /vol.../*.fpk --dry-run --yes` for an FPK that is already on the NAS. The path must be a concrete `/vol...` path, must end with `.fpk`, and the remote file size must be no larger than 10GB. CLI checks the remote file property before creating the App Center remote package task.
 
@@ -243,3 +243,7 @@ Manual FPK installation and install/update with `--package-type file` check pack
 ```
 
 Dry-run still uploads/parses the package but starts no installation. A mismatched fingerprint is rejected even during dry-run. If no usable fingerprint is available, use a server supporting package verification or App Center UI. On `10900`, stop, rerun dry-run and obtain explicit confirmation of the current result; never automatically reuse the old fingerprint. Accepting risk does not make an unsigned package trusted.
+
+## Manual FPK upgrades
+
+Use `app install-fpk` for local uploads and NAS paths. Installed apps require `installedInfo.canUpgrade=true` to upgrade. Non-root upgrades reuse the installed volume, which also defaults as the data volume. Check `operation` (`install` or `update`), version and signature risks with `--dry-run --yes` before confirming a fingerprint with `--accept-package-risk`. Dry runs start neither task. Upgrade requests use `updateVersion`.

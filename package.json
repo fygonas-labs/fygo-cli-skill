@@ -1,6 +1,6 @@
 {
   "name": "fygo-cli-skill",
-  "version": "0.8.2",
+  "version": "0.9.0",
   "private": true,
   "description": "Fygo CLI Skill",
   "license": "MIT",

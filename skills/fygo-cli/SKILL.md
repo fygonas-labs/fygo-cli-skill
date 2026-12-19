@@ -23,7 +23,7 @@ In Git Bash or MSYS2, also call `scripts/fygo-cli.cmd` and set `export MSYS_NO_P
 
 For login, profiles, connection failures or recovery, read the [connection entry](entries/trim-shared.md) and [OAuth guide](reference/oauth.md). Read [conventions](reference/_conventions.md) for fields and the [index](reference/_index.md) for module guidance.
 
-1. The Agent runs `login --authorize-only --agent-name '<agent>'` (use `codex` for Codex) for the user's target and profile. The CLI builds `{hostname}-{agent}` automatically; share the returned link.
+1. The Agent runs `login --authorize-only --agent-name '<agent>'` (use `codex` for Codex) for the user's target and profile. The CLI builds `{hostname}-{agent}` automatically (removing a trailing `.local` and shortening long names as described in the [OAuth guide](reference/oauth.md)); share the returned link.
 2. The user signs in and authorizes in their browser, then explicitly sends the one-time code back. No user terminal is required.
 3. The Agent runs `login --code` on the same execution host, as the same system user, with the same configuration environment, profile and connection options. Confirm token persistence and a read-only request before reporting success.
 
@@ -60,4 +60,4 @@ The user handles passwords, 2FA and browser consent. Accept only the code they e
 
 For natural-language image search, use `fygo-cli photos search "sunset at the beach" --ai` or the equivalent `photos magic-search`; read `reference/photos.md` for parameters and results.
 
-Before manual FPK installation, run `app install-fpk <file> --dry-run --yes`. After the user reviews and accepts the package risk, confirm its exact fingerprint with `--accept-package-risk <fingerprint>`; see `reference/app-center.md`.
+Before manual FPK installation or upgrade, run `app install-fpk <file> --dry-run --yes`. After the user reviews and accepts the package risk, confirm its exact fingerprint with `--accept-package-risk <fingerprint>`; see `reference/app-center.md`.
