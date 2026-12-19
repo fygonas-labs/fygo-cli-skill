@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.8.0",
+  "version": "0.8.2",
   "files": [
     {
       "path": ".gitignore",
@@ -12,11 +12,11 @@
     },
     {
       "path": "package.json",
-      "sha256": "63db09d8a85ca250f6db7a212a39a64f0f66a211d994c87aa2cc423b0ec66302"
+      "sha256": "d650591077791af4be8df7e252df5e350bbe87d69fbfc41a864e39aeff9b889e"
     },
     {
       "path": "README.md",
-      "sha256": "70896c8e14fec9a05a95246472bce95e9a05878495276bb5bd9a4f5d9c6b79ab"
+      "sha256": "c20600dfaa49d4b85b7843de62168ce8f3d8d63412c9e3a1249b47e2af62749b"
     },
     {
       "path": "skills/fygo-cli/entries/trim-app.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "skills/fygo-cli/runtime-manifest.json",
-      "sha256": "0a1d3ebce1e6cea9915f4e03d46add3bd2e33f3d59e97aa2287694b7b6fae964"
+      "sha256": "d2cff28bd1b066d285247f1051e423b6c9a9e941bd202df50f8ef9cbe71ab1d1"
     },
     {
       "path": "skills/fygo-cli/runtime-setup.md",
@@ -160,7 +160,7 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli",
-      "sha256": "a3e60e654d0e8531907d362e4249532336087bee40212b16b77479d91569ba88"
+      "sha256": "a26b4676c34200260426e08d971adc8dddaddc98bf1aa3adcdf65c68cfbbe22b"
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.cmd",
@@ -168,15 +168,15 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.ps1",
-      "sha256": "ced0f0be97768359b75c2ee131adaf046e6ef1417f6f36d0b41248909abd0299"
+      "sha256": "dd6a29e3462bc89e613759ec4ba4ae8a8ed63e8fb3cba03c484650aed12b5d7c"
     },
     {
       "path": "skills/fygo-cli/SKILL.md",
-      "sha256": "d9c898acfe10a426fb6357be364a309f61eb629da24b27e61d51e0b58f107d48"
+      "sha256": "1d94588d9d2392be0f06af255dc155e1d72cdd304076bc04aadb8c23decd9da9"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "4ade37669f8e2b3fd64f25fc6350f47e3831beb935ed38393796d67bd2665bf5"
+      "sha256": "ffee6413e73bf7f5466cf34a60ae1833eec43f2d48c30c38154fc10ac3ae11f0"
     }
   ]
 }
