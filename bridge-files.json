@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": "0.8.2",
+  "version": "0.9.0",
   "files": [
     {
       "path": ".gitignore",
@@ -12,7 +12,7 @@
     },
     {
       "path": "package.json",
-      "sha256": "d650591077791af4be8df7e252df5e350bbe87d69fbfc41a864e39aeff9b889e"
+      "sha256": "4fd53808ee9d061567eb280494ce3b9f53b44d707daf2559efe0840f0dcda101"
     },
     {
       "path": "README.md",
@@ -80,7 +80,7 @@
     },
     {
       "path": "skills/fygo-cli/reference/app-center.md",
-      "sha256": "37fd8bb39b42e1bda3da8518b5b437f2d1fc3433080a31782f6e30b0ea9e2845"
+      "sha256": "e3927e8bd8e68499b7d01a669d7931c9869bbae8595de4c00d78cc067ee15e3b"
     },
     {
       "path": "skills/fygo-cli/reference/dockermgr.md",
@@ -104,7 +104,7 @@
     },
     {
       "path": "skills/fygo-cli/reference/oauth.md",
-      "sha256": "c48cd30bd9559cda0adeb5a9041e75fb5ae5a92c43d43edbf5928d7126fea6ed"
+      "sha256": "4c1e5b9a773340f676ccb629a821b8a0e6ccddaec26013828b89719307bcfbf4"
     },
     {
       "path": "skills/fygo-cli/reference/photos.md",
@@ -152,7 +152,7 @@
     },
     {
       "path": "skills/fygo-cli/runtime-manifest.json",
-      "sha256": "d2cff28bd1b066d285247f1051e423b6c9a9e941bd202df50f8ef9cbe71ab1d1"
+      "sha256": "6709b5beef9a2ba11976123fb51903de92194cbd0494d816e4583c74f09fd840"
     },
     {
       "path": "skills/fygo-cli/runtime-setup.md",
@@ -160,7 +160,7 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli",
-      "sha256": "a26b4676c34200260426e08d971adc8dddaddc98bf1aa3adcdf65c68cfbbe22b"
+      "sha256": "0e156c00c0cbf33ee375f4209836d5a1641cb71eb96a0cb026cf446ae16e67ad"
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.cmd",
@@ -168,15 +168,15 @@
     },
     {
       "path": "skills/fygo-cli/scripts/fygo-cli.ps1",
-      "sha256": "dd6a29e3462bc89e613759ec4ba4ae8a8ed63e8fb3cba03c484650aed12b5d7c"
+      "sha256": "bb463c33934005ec5a845c1cb145abfe0aa7abf6e31c7d6784d8955aad25e0e8"
     },
     {
       "path": "skills/fygo-cli/SKILL.md",
-      "sha256": "1d94588d9d2392be0f06af255dc155e1d72cdd304076bc04aadb8c23decd9da9"
+      "sha256": "e1f3be23be3cf25e5790f693277805933090ad313dbd77151d29005f26e602f2"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
-      "sha256": "ffee6413e73bf7f5466cf34a60ae1833eec43f2d48c30c38154fc10ac3ae11f0"
+      "sha256": "7d84ae072229b5e76dca2511c50d4e03c7e5749a89e6bf961139a82bb50c590a"
     }
   ]
 }
